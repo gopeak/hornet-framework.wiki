@@ -1,6 +1,5 @@
 Hornet-framework 具有高性能,轻量级,易于上手的PHP LMVC 开发框架.
 
- <a href="http://192.168.3.213/ismond/xphp/commits/master"><img alt="coverage report" src="http://192.168.3.213/ismond/xphp/badges/master/coverage.svg" /></a>
 
 ## 文档 
 - [安装](安装) 
@@ -16,8 +15,7 @@ Hornet-framework 具有高性能,轻量级,易于上手的PHP LMVC 开发框架.
 
 ## LMVC模式
 LMVC分别是 Logic逻辑 Model模型 View视图 Ctrl控制器，是传统的MVC模式的增强,多一层Logic层，目的是解决在复杂的应用系统时，逻辑代码混杂于Model或Ctrl之间的问题。 
-![lmvc](http://192.168.3.213/ismond/xphp/uploads/4ba3a2b1db4af130524e65e87696d946/lvmc.jpg)
-
+![](http://112.74.12.52/lvmc.jpg)
 
 
 ## 目录说明:
@@ -41,8 +39,7 @@ LMVC分别是 Logic逻辑 Model模型 View视图 Ctrl控制器，是传统的MVC
 
 Hornet-framework 还实现了 如下技术架构方案
 
-![](http://192.168.3.213/ismond/xphp/uploads/0ba90cac8f2f7549ceef73b52487d162/%E7%B3%BB%E7%BB%9F%E7%BB%93%E6%9E%84%E5%9B%BE.jpg)
-
+![](http://112.74.12.52/sys.jpg)
 
 因时间有限,写的比较仓促,后面陆续补充
 
