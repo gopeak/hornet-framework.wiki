@@ -41,7 +41,7 @@ Hornet-framework 还实现了 如下技术架构方案
 
 ![](http://wx.888zb.com/other/sys.jpg)
 
-因时间有限,写的比较仓促,后面陆续补充
+
 
 be fun ~~  
 
